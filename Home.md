@@ -3,7 +3,7 @@
 - [Кабінет](dashboard)
 - [Підприємство](company)
 - [Працівники](people)
-- [Табель робочого часу](time-sheet) [![Issue #180](https://img.shields.io/github/issues/detail/state/serhii-untilov/payroll-smb/180)](../issues/180)
+- [Табель робочого часу](time-sheet)
 - [Розрахункова відомість](salary)
 - [Платіжні відомості](payroll)
 - [Звіти](reports)
