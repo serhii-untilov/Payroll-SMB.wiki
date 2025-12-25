@@ -2,7 +2,7 @@
 
 [![Issue #180](https://img.shields.io/github/issues/detail/state/serhii-untilov/payroll-smb/180)](../issues/180)
 
-* [Графіки роботи](work-schedule)
+* [Норми робочого часу](work-norm)
 * Табель-календар
 * Робочий час працівників
 * Неявки та простої
