@@ -58,3 +58,8 @@ Role                      |Create|Read  |Update|Delete|For every company|For own
 Адміністратор підприємства|+     |+     |+     |+     |                 |+           |
 Користувач                |      |+     |      |      |                 |            |
 Працівник                 |      |+     |      |      |                 |            |
+
+## Особливості реалізації
+
+Soft deletion
+Optimistic locking
