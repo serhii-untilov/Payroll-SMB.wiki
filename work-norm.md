@@ -52,7 +52,7 @@
 
 Згідно Правил застосування (ApplicationRules) та Ролей (Roles), користувачі мають такі повноваження:
 
-Role                      |Create|Read  |Update|Delete|For all companies|For own only|
+Role                      |Create|Read  |Update|Delete|For every company|For own only|
 --------------------------|------|------|------|------|-----------------|------------|
 Адміністратор системи     |+     |+     |+     |+     |+                |            |
 Адміністратор підприємства|+     |+     |+     |+     |                 |+           |
