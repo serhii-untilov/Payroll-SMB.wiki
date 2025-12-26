@@ -4,7 +4,7 @@
 
 ## Структура
 
-|Attribute|Type                          |Name    |Default   |
-|---------|------------------------------|--------|----------|
-|name     |string(50)                    |Назва   |not null  |
-|type     |[RoleTypeEnum](role-type-enum)|Тип ролі|not null  |
+|Attribute|Type                     |Name    |Default   |
+|---------|-------------------------|--------|----------|
+|name     |string(50)               |Назва   |not null  |
+|type     |[RoleTypeEnum](role-type)|Тип ролі|not null  |
