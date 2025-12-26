@@ -61,5 +61,5 @@ Role                      |Create|Read  |Update|Delete|For every company|For own
 
 ## Особливості реалізації
 
-Soft deletion
-Optimistic locking
+- Soft deletion
+- Optimistic locking
