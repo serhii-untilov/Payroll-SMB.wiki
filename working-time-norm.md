@@ -25,6 +25,13 @@
 |summarizedPeriod     |SummarizedPeriodEnum|Період підсумованого обліку часу    |null      |
 |overtimePaymentTypeId|entity(PaymentType) |Вид оплати переробітку              |null      |
 
+## Особливості реалізації
+
+- [Audit](audit)
+- [Soft deletion](soft-deletion)
+- [Versioning](versioning)
+- [Optimistic locking](optimistic-locking)
+
 ## Заповнення
 
 Заповнення таблиці виконується засобами міграції.
@@ -58,8 +65,3 @@ System admin |+     |+     |+     |+     |+                |                    
 Company admin|+     |+     |+     |+     |                 |+                   |
 Accountant   |      |+     |      |      |                 |                    |
 Employee     |      |+     |      |      |                 |                    |
-
-## Особливості реалізації
-
-- Soft deletion
-- Optimistic locking
