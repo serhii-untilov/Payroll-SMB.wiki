@@ -4,11 +4,11 @@
 
 ## Структура
 
-|Attribute            |Type      |Name              |Default   |
-|---------------------|----------|------------------|----------|
-|entity               |string(30)|сутність          |not null  |
-|entityId             |ID        |ID запису сутності|not null  |
-|companyId            |ID        |ID підприємства   |null      |
+|Attribute |Type      |Name              |Default   |
+|----------|----------|------------------|----------|
+|entityName|string(30)|Назва сутності    |not null  |
+|entityId  |ID        |ID запису сутності|not null  |
+|companyId |ID        |ID підприємства   |null      |
 
 ## Сценарії використання
 
