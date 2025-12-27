@@ -6,8 +6,7 @@
 
 Обліковий період роботодавець встановлює самостійно і це може бути місяць, квартал, півріччя, рік.
 
-Джерело: https://[7eminar](https://7eminar.ua/news/435-oplata-praci-za-pidsumovanogo-robocogo-casu).ua/news/435-oplata-praci-za-pidsumovanogo-robocogo-casu
-Джерело: https://[7eminar](https://7eminar.ua/news/435-oplata-praci-za-pidsumovanogo-robocogo-casu).ua/news/435-oplata-praci-za-pidsumovanogo-robocogo-casu
+Джерело: [7eminar](https://7eminar.ua/news/435-oplata-praci-za-pidsumovanogo-robocogo-casu)
 
 ## Перелік (string enum) типів облікових періодів
 
