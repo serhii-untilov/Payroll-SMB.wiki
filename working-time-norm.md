@@ -1,29 +1,29 @@
-# Норми робочого часу (WorkingTimeNorm)
+# Норма робочого часу (WorkingTimeNorm)
 
 Опис періодичних графіків роботи.<br>
 Використовується для заповнення планового та фактичного табелю обліку робочого часу.
 
 ## Структура
 
-|Attribute            |Type                                 |Name                                |Default   |
-|---------------------|-------------------------------------|------------------------------------|----------|
-|code                 |string(10)                           |Код                                 |null      |
-|name                 |string(50)                           |Назва                               |not null  |
-|description          |string(250)                          |Опис                                |null      |
-|dateFrom             |date                                 |Дата початку дії                    |2024-01-01|
-|dateTo               |date                                 |Дата кінця дії                      |9999-12-31|
-|payDayOff            |boolean                              |Доплата за роботу у вихідні дні     |false     |
-|payHoliday           |boolean                              |Доплата за роботу у святкові дні    |false     |
-|payEvening           |boolean                              |Доплата за роботу у вечірні години  |false     |
-|payNight             |boolean                              |Доплата за роботу у нічні   години  |false     |
-|payOvertime          |boolean                              |Доплата за роботу понадурочно       |false     |
-|useHolidays          |boolean                              |Вплив святкових днів (заміщення)    |true      |
-|useShrinked          |boolean                              |Вплив скорочення передсвяткових днів|true      |
-|useSwapped           |boolean                              |Вплив перенесених святкових днів    |true      |
-|useRate              |boolean                              |Вплив кількості ставок працівника   |false     |
-|isSummarized         |boolean                              |Підсумований облік робочого часу    |false     |
-|summarizedPeriod     |[SummarizedPeriod](summarized-period)|Період підсумованого обліку часу    |null      |
-|overtimePaymentTypeId|[PaymentType](payment-type)          |Вид оплати переробітку              |null      |
+Attribute            |Type                                 |Name                                |Default
+---------------------|-------------------------------------|------------------------------------|----------
+code                 |string(10)                           |Код                                 |null
+name                 |string(50)                           |Назва                               |not null
+description          |string(250)                          |Опис                                |null
+dateFrom             |date                                 |Дата початку дії                    |2024-01-01
+dateTo               |date                                 |Дата кінця дії                      |9999-12-31
+payDayOff            |boolean                              |Доплата за роботу у вихідні дні     |false
+payHoliday           |boolean                              |Доплата за роботу у святкові дні    |false
+payEvening           |boolean                              |Доплата за роботу у вечірні години  |false
+payNight             |boolean                              |Доплата за роботу у нічні   години  |false
+payOvertime          |boolean                              |Доплата за роботу понадурочно       |false
+useHolidays          |boolean                              |Вплив святкових днів (заміщення)    |true
+useShrinked          |boolean                              |Вплив скорочення передсвяткових днів|true
+useSwapped           |boolean                              |Вплив перенесених святкових днів    |true
+useRate              |boolean                              |Вплив кількості ставок працівника   |false
+isSummarized         |boolean                              |Підсумований облік робочого часу    |false
+summarizedPeriod     |[SummarizedPeriod](summarized-period)|Період підсумованого обліку часу    |null
+overtimePaymentTypeId|[PaymentType](payment-type)          |Вид оплати переробітку              |null
 
 ## Особливості реалізації
 
@@ -48,13 +48,6 @@
 - 40-годинний робочий тиждень, 6 днів (пн – пт – 7 год , сб 5 год)
 
 Інші норми додавати за необхідності.
-
-## Застосування
-
-Норми робочого часу застосовуються для підприємства згідно із записами таблиці [Правила застосування](application-rule).
-В якій наявність запису з ключем "Назва сутності, ID сутності, ID підприємства" означає - запис застосовується в обліку підприємства.
-
-Застосування - означає використання запису робочої норми для фонових процедур заповнення таблиць: Табель-Календар, Плановий табель робочого часу, Фактичний табель робочого часу, та інших, а також видимість норм робочого часу для користувача у формах додатку при роботі із конкретним підприємством.
 
 ## Доступ
 
