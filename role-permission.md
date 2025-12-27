@@ -21,18 +21,18 @@ allowed              |boolean                              |Дозволено  
 
 ## Шаблон доступу до довідників
 
-Role         |Create|Read  |Update|Delete|Every company|Own company|Own card
--------------|------|------|------|------|-------------|-----------|--------
-System admin |+     |+     |+     |+     |+            |           |
-Company admin|+     |+     |+     |+     |             |+          |
-Accountant   |      |+     |      |      |             |+          |
-Employee     |      |+     |      |      |             |           |+
+Role type                 |Create|Read  |Update|Delete|Every company|Own company|Own card
+--------------------------|------|------|------|------|-------------|-----------|--------
+[System admin](role-type) |+     |+     |+     |+     |+            |           |
+[Company admin](role-type)|+     |+     |+     |+     |             |+          |
+[Accountant](role-type)   |      |+     |      |      |             |+          |
+[Employee](role-type)     |      |+     |      |      |             |           |+
 
 ## Шаблон доступу до таблиць обліку
 
-Role         |Create|Read  |Update|Delete|Every company|Own company|Own card
--------------|------|------|------|------|-------------|-----------|--------
-System admin |+     |+     |+     |+     |+            |           |
-Company admin|+     |+     |+     |+     |             |+          |
-Accountant   |+     |+     |+     |+     |             |+          |
-Employee     |      |+     |      |      |             |           |+
+Role type                 |Create|Read  |Update|Delete|Every company|Own company|Own card
+--------------------------|------|------|------|------|-------------|-----------|--------
+[System admin](role-type) |+     |+     |+     |+     |+            |           |
+[Company admin](role-type)|+     |+     |+     |+     |             |+          |
+[Accountant](role-type)   |+     |+     |+     |+     |             |+          |
+[Employee](role-type)     |      |+     |      |      |             |           |+
