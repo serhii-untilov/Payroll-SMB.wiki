@@ -14,7 +14,10 @@
 
 ## Структура
 
-|Attribute            |Type                                 |Name                                |Default   |
-|---------------------|-------------------------------------|------------------------------------|----------|
-|companyId            |[Company](company)                   |Код                                 |null      |
-|name                 |string(50)                           |Назва                               |not null  |
+|Attribute |Type                 |Name                       |Default |
+|----------|---------------------|---------------------------|--------|
+|companyId |[Companies](company) |Код                        |not null|
+|resource  |[Resources](resource)|Назва ресурсу (таблиці)    |not null|
+|resourceId|integer              |Id запису ресурсу (таблиці)|not null|
+|action    |[Actions](action)    |Операція                   |not null|
+|allowed   |boolean              |Дозволено                  |false   |
