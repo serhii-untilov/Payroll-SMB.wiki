@@ -54,4 +54,4 @@ overtimePaymentTypeId|[PaymentType](payment-type)          |Вид оплати 
 
 ## Доступ
 
-[Шаблон доступу до довідників](role-permission).
+[Шаблон доступу до довідників](role-permission#шаблон-доступу-до-довідників).
