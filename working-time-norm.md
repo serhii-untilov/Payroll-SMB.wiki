@@ -22,7 +22,7 @@ useHolidays          |boolean                              |Вплив свят�
 useShrinked          |boolean                              |Вплив скорочення передсвяткових днів|true
 useSwapped           |boolean                              |Вплив перенесених святкових днів    |true
 useRate              |boolean                              |Вплив кількості ставок працівника   |false
-accountingPeriod     |[WorkingTimeAccPeriod](working-time-acc-period)|Обліковий період       |[Daily](working-time-acc-period)
+accountingPeriod     |[WorkingTimeAccPeriod](working-time-acc-period)|Обліковий період       |[Day](working-time-acc-period)
 overtimePaymentTypeId|[PaymentType](payment-type)          |Вид оплати переробітку              |null
 
 ## Особливості реалізації
