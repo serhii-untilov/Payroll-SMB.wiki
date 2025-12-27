@@ -31,6 +31,7 @@
 - [Soft deletion](soft-deletion)
 - [Versioning](versioning)
 - [Optimistic locking](optimistic-locking)
+- [Company row permissions](company-row-permission)
 
 ## Заповнення
 
