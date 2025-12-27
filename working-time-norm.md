@@ -54,11 +54,4 @@ overtimePaymentTypeId|[PaymentType](payment-type)          |Вид оплати 
 
 ## Доступ
 
-Згідно [Правил застосування](application-rule) та [Ролей](role), користувачі мають такі повноваження:
-
-Role         |Create|Read  |Update|Delete|For every company|For own company only|
--------------|------|------|------|------|-----------------|--------------------|
-System admin |+     |+     |+     |+     |+                |                    |
-Company admin|+     |+     |+     |+     |                 |+                   |
-Accountant   |      |+     |      |      |                 |                    |
-Employee     |      |+     |      |      |                 |                    |
+[Шаблон доступу до довідників](role-permission).
