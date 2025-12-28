@@ -2,9 +2,9 @@
 
 Перелік (string enum) операцій над ресурсами (таблицями) системи.
 
-Action|Literal
-------|-------
-Create|create
-Read  |read
-Update|update
-Delete|delete
+Constant|Value |Name
+--------|------|---------
+Create  |create|Створення
+Read    |read  |Перегляд
+Update  |update|Оновлення
+Delete  |delete|Видалення

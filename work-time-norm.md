@@ -6,24 +6,24 @@
 
 ## Структура
 
-Attribute            |Type                                     |Name                                |Default
----------------------|-----------------------------------------|------------------------------------|----------
-code                 |string(10)                               |Код                                 |null
-name                 |string(50)                               |Назва                               |not null
-description          |string(250)                              |Опис                                |null
-dateFrom             |date                                     |Дата початку дії                    |2024-01-01
-dateTo               |date                                     |Дата кінця дії                      |9999-12-31
-payDayOff            |boolean                                  |Доплата за роботу у вихідні дні     |false
-payHoliday           |boolean                                  |Доплата за роботу у святкові дні    |false
-payEvening           |boolean                                  |Доплата за роботу у вечірні години  |false
-payNight             |boolean                                  |Доплата за роботу у нічні   години  |false
-payOvertime          |boolean                                  |Доплата за роботу понадурочно       |false
-useHolidays          |boolean                                  |Вплив святкових днів (заміщення)    |true
-useShrinked          |boolean                                  |Вплив скорочення передсвяткових днів|true
-useSwapped           |boolean                                  |Вплив перенесених святкових днів    |true
-useRate              |boolean                                  |Вплив кількості ставок працівника   |false
-accountingPeriod     |[WorkTimeAccPeriod](work-time-acc-period)|Обліковий період                    |[Day](work-time-acc-period)
-overtimePaymentTypeId|[PaymentType](payment-type)              |Вид оплати переробітку              |null
+Attribute            |Type                              |Name                                |Default
+---------------------|----------------------------------|------------------------------------|----------
+code                 |string(10)                        |Код                                 |null
+name                 |string(50)                        |Назва                               |not null
+description          |string(250)                       |Опис                                |null
+dateFrom             |date                              |Дата початку дії                    |2024-01-01
+dateTo               |date                              |Дата кінця дії                      |9999-12-31
+payDayOff            |boolean                           |Доплата за роботу у вихідні дні     |false
+payHoliday           |boolean                           |Доплата за роботу у святкові дні    |false
+payEvening           |boolean                           |Доплата за роботу у вечірні години  |false
+payNight             |boolean                           |Доплата за роботу у нічні   години  |false
+payOvertime          |boolean                           |Доплата за роботу понадурочно       |false
+useHolidays          |boolean                           |Вплив святкових днів (заміщення)    |true
+useShrinked          |boolean                           |Вплив скорочення передсвяткових днів|true
+useSwapped           |boolean                           |Вплив перенесених святкових днів    |true
+useRate              |boolean                           |Вплив кількості ставок працівника   |false
+workTimePeriod       |[WorkTimePeriod](work-time-period)|Обліковий період                    |[Day](work-time-period)
+overtimePaymentTypeId|[PaymentType](payment-type)       |Вид оплати переробітку              |null
 
 ## Особливості реалізації
 

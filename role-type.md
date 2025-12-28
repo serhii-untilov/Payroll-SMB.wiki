@@ -4,7 +4,7 @@
 
 Див. [Діаграма Права доступу](permissions-diagram).
 
-RoleType            |String literal       |Comment                   
+Constant            |Value                |Name
 --------------------|---------------------|--------------------------
 SystemAdministrator |system-administrator |Адміністратор системи
 CompanyAdministrator|company-administrator|Адміністратор підприємства
