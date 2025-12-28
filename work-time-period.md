@@ -10,7 +10,7 @@
 
 Джерело: [7eminar](https://7eminar.ua/news/435-oplata-praci-za-pidsumovanogo-robocogo-casu)
 
-## Перелік (string enum) типів облікових періодів
+## Перелік (enum) типів облікових періодів
 
 Constant|Value    |Name
 --------|---------|------------------------------
