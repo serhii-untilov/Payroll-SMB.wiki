@@ -2,7 +2,7 @@
 
 [![Issue #180](https://img.shields.io/github/issues/detail/state/serhii-untilov/payroll-smb/180)](../issues/180)
 
-Сторінка "Табель робочого часу" містить розділи:
+Сторінка "Табель робочого часу" містить поле вибору облікового періоду і розділи:
 
 * [Норми робочого часу](working-time-norm)
 * [Табель-календар](timesheet-calendar)
