@@ -5,8 +5,8 @@
 Сторінка "Табель робочого часу" містить поле вибору розрахункового періоду і розділи:
 
 * [Норми робочого часу](working-time-norm)
-* [Табель-календар](timesheet-calendar)
-* [Робочий час](timesheet)
+* [Календар](timesheet-calendar)
+* [Табель робочого часу](timesheet)
 * [Неявки та простої](absenсe-downtime)
 * [Підсумки](timesheet-summary)
 
