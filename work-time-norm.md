@@ -1,5 +1,7 @@
 # Норма тривалості робочого часу (WorkTimeNorm)
 
+[![Issue #230](https://img.shields.io/github/issues/detail/state/serhii-untilov/payroll-smb/230)](../issues/230)
+
 Опис періодичних графіків роботи.
 
 Використовується для заповнення планового та фактичного табелю обліку робочого часу.
