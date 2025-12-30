@@ -31,6 +31,7 @@ Role type                 |Create|Read  |Update|Delete|Every company|Own company
 [Company admin](role-type)|+     |+     |+     |+     |             |+          |
 [Accountant](role-type)   |      |+     |      |      |             |+          |
 [Employee](role-type)     |      |+     |      |      |             |           |+
+[Manager](role-type)      |      |+     |      |      |             |+          |
 
 ## Шаблон доступу до таблиць обліку
 
@@ -40,3 +41,4 @@ Role type                 |Create|Read  |Update|Delete|Every company|Own company
 [Company admin](role-type)|+     |+     |+     |+     |             |+          |
 [Accountant](role-type)   |+     |+     |+     |+     |             |+          |
 [Employee](role-type)     |      |+     |      |      |             |           |+
+[Manager](role-type)      |      |+     |      |      |             |+          |
