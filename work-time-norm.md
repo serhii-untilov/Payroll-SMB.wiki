@@ -24,6 +24,7 @@ useHolidays          |boolean                           |Вплив святко
 useShrinked          |boolean                           |Вплив скорочення передсвяткових днів|true
 useSwapped           |boolean                           |Вплив перенесених святкових днів    |true
 useRate              |boolean                           |Вплив кількості ставок працівника   |false
+usePhases            |boolean                           |Фази гнучкого графіка роботи        |false
 workTimePeriod       |[WorkTimePeriod](work-time-period)|Обліковий період                    |[Day](work-time-period)
 overtimePaymentTypeId|[PaymentType](payment-type)       |Вид оплати переробітку              |null
 
