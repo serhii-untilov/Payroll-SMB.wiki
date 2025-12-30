@@ -21,7 +21,7 @@ payEvening           |boolean                           |Доплата за р�
 payNight             |boolean                           |Доплата за роботу у нічні   години  |false
 payOvertime          |boolean                           |Доплата за роботу понадурочно       |false
 useHolidays          |boolean                           |Вплив святкових днів (заміщення)    |true
-useShrinked          |boolean                           |Вплив скорочення передсвяткових днів|true
+useShortened         |boolean                           |Вплив скорочення передсвяткових днів|true
 useSwapped           |boolean                           |Вплив перенесених святкових днів    |true
 usePhases            |boolean                           |Фази гнучкого графіка роботи        |false
 useRate              |boolean                           |Вплив кількості ставок працівника   |false
