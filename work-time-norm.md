@@ -13,7 +13,7 @@ Attribute            |Type                              |Name                   
 code                 |string(10)                        |Код                                 |null
 name                 |string(50)                        |Назва                               |not null
 description          |string(250)                       |Опис                                |null
-dateFrom             |date                              |Дата початку дії                    |2024-01-01
+dateFrom             |date                              |Дата початку дії                    |2024-04-22
 dateTo               |date                              |Дата кінця дії                      |9999-12-31
 payDayOff            |boolean                           |Доплата за роботу у вихідні дні     |false
 payHoliday           |boolean                           |Доплата за роботу у святкові дні    |false
