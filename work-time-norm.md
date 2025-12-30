@@ -23,8 +23,8 @@ payOvertime          |boolean                           |Доплата за р�
 useHolidays          |boolean                           |Вплив святкових днів (заміщення)    |true
 useShrinked          |boolean                           |Вплив скорочення передсвяткових днів|true
 useSwapped           |boolean                           |Вплив перенесених святкових днів    |true
-useRate              |boolean                           |Вплив кількості ставок працівника   |false
 usePhases            |boolean                           |Фази гнучкого графіка роботи        |false
+useRate              |boolean                           |Вплив кількості ставок працівника   |false
 workTimePeriod       |[WorkTimePeriod](work-time-period)|Обліковий період                    |[Day](work-time-period)
 overtimePaymentTypeId|[PaymentType](payment-type)       |Вид оплати переробітку              |null
 
