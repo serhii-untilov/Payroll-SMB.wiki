@@ -8,6 +8,6 @@ Constant            |Value                |Name
 --------------------|---------------------|--------------------------
 SystemAdmin         |system-admin         |Адміністратор системи
 CompanyAdmin        |company-admin        |Адміністратор підприємства
-Accountant          |accountant           |Бухгалтер, веде облік
+Accountant          |accountant           |Бухгалтер
 Employee            |employee             |Працівник підприємства
 Manager             |manager              |Керівник
