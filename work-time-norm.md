@@ -15,11 +15,6 @@ name                 |string(50)                        |Назва             
 description          |string(250)                       |Опис                                |null
 dateFrom             |date                              |Дата початку дії                    |2024-04-22
 dateTo               |date                              |Дата кінця дії                      |9999-12-31
-payDayOff            |boolean                           |Доплата за роботу у вихідні дні     |false
-payHoliday           |boolean                           |Доплата за роботу у святкові дні    |false
-payEvening           |boolean                           |Доплата за роботу у вечірні години  |false
-payNight             |boolean                           |Доплата за роботу у нічні   години  |false
-payOvertime          |boolean                           |Доплата за роботу понадурочно       |false
 useHolidays          |boolean                           |Вплив святкових днів (заміщення)    |true
 useShortened         |boolean                           |Вплив скорочення передсвяткових днів|true
 useSwapped           |boolean                           |Вплив перенесених святкових днів    |true
