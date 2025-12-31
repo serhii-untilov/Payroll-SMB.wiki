@@ -26,7 +26,6 @@ useSwapped           |boolean                           |Вплив перене
 usePhases            |boolean                           |Фази гнучкого графіка роботи        |false
 useRate              |boolean                           |Вплив кількості ставок працівника   |false
 workTimePeriod       |[WorkTimePeriod](work-time-period)|Обліковий період                    |[Day](work-time-period)
-overtimePaymentTypeId|[PaymentType](payment-type)       |Вид оплати переробітку              |null
 
 ## Особливості реалізації
 
