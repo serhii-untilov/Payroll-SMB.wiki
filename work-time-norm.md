@@ -18,7 +18,7 @@ dateFrom          |date                                   |Дата початк
 dateTo            |date                                   |Дата кінця дії                      |9999-12-31
 applyHolidays     |boolean                                |Вплив святкових днів (заміщення)    |true
 applyShortenedDays|boolean                                |Вплив скорочення передсвяткових днів|true
-applySwappedDays  |boolean                                |Вплив перенесених святкових днів    |true
+applyMovedDays    |boolean                                |Вплив перенесених святкових днів    |true
 applyPhases       |boolean                                |Фази гнучкого графіка роботи        |false
 applyRate         |boolean                                |Вплив кількості ставок працівника   |false
 
