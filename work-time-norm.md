@@ -15,11 +15,11 @@ name                 |string(50)                        |Назва             
 description          |string(250)                       |Опис                                |null
 dateFrom             |date                              |Дата початку дії                    |2024-04-22
 dateTo               |date                              |Дата кінця дії                      |9999-12-31
-useHolidays          |boolean                           |Вплив святкових днів (заміщення)    |true
-useShortened         |boolean                           |Вплив скорочення передсвяткових днів|true
-useSwapped           |boolean                           |Вплив перенесених святкових днів    |true
-usePhases            |boolean                           |Фази гнучкого графіка роботи        |false
-useRate              |boolean                           |Вплив кількості ставок працівника   |false
+applyHolidays        |boolean                           |Вплив святкових днів (заміщення)    |true
+applyShortenedDays   |boolean                           |Вплив скорочення передсвяткових днів|true
+applySwappedDays     |boolean                           |Вплив перенесених святкових днів    |true
+applyPhases          |boolean                           |Фази гнучкого графіка роботи        |false
+applyRate            |boolean                           |Вплив кількості ставок працівника   |false
 workTimePeriod       |[WorkTimePeriod](work-time-period)|Обліковий період                    |[Day](work-time-period)
 
 ## Особливості реалізації
