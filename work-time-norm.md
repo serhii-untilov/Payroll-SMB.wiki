@@ -20,7 +20,7 @@ applyShortenedDays   |boolean                           |Вплив скороч
 applySwappedDays     |boolean                           |Вплив перенесених святкових днів    |true
 applyPhases          |boolean                           |Фази гнучкого графіка роботи        |false
 applyRate            |boolean                           |Вплив кількості ставок працівника   |false
-workTimePeriod       |[WorkTimePeriod](work-time-period)|Обліковий період                    |[Day](work-time-period)
+type                 |[WorkTimeNormType](work-time-norm-type)|Тип обліку робочого часу       |[Day](work-time-norm-type)
 
 ## Особливості реалізації
 
