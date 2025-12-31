@@ -13,6 +13,7 @@ Attribute         |Type                                   |Name                 
 code              |string(10)                             |Код                                 |null
 name              |string(50)                             |Назва                               |not null
 description       |string(250)                            |Опис                                |null
+type              |[WorkTimeNormType](work-time-norm-type)|Тип обліку робочого часу            |[Day](work-time-norm-type)
 dateFrom          |date                                   |Дата початку дії                    |2024-04-22
 dateTo            |date                                   |Дата кінця дії                      |9999-12-31
 applyHolidays     |boolean                                |Вплив святкових днів (заміщення)    |true
@@ -20,7 +21,6 @@ applyShortenedDays|boolean                                |Вплив скоро
 applySwappedDays  |boolean                                |Вплив перенесених святкових днів    |true
 applyPhases       |boolean                                |Фази гнучкого графіка роботи        |false
 applyRate         |boolean                                |Вплив кількості ставок працівника   |false
-type              |[WorkTimeNormType](work-time-norm-type)|Тип обліку робочого часу            |[Day](work-time-norm-type)
 
 ## Особливості реалізації
 
