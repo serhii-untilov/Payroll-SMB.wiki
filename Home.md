@@ -3,7 +3,7 @@
 # ⚠️ Deprecated
 
 Documentation has moved to:
-https://github.com/serhii-untilov/Payroll-SMB/tree/main/docs
+https://github.com/serhii-untilov/Payroll-SMB/tree/master/docs
 
 This repository is no longer maintained.
 
