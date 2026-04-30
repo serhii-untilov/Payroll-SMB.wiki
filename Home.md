@@ -1,5 +1,12 @@
 # Заробітна плата (Payroll‐SMB)
 
+# ⚠️ Deprecated
+
+Documentation has moved to:
+https://github.com/serhii-untilov/Payroll-SMB/tree/main/docs
+
+This repository is no longer maintained.
+
 ## Підприємство
 
 - [Кабінет](dashboard)
